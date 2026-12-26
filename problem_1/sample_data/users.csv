@@ -1,0 +1,11 @@
+name,email,role
+Aarav Sharma,aarav.sharma@example.com,engineer
+Priya Nair,Priya.Nair@Example.com,analyst
+Rohan Verma,rohan.verma@example.com,admin
+Meera Iyer,meera.iyer@example.com,engineer
+Duplicate User,aarav.sharma@example.com,viewer
+Invalid Email User,not-an-email,viewer
+,missing.name@example.com,viewer
+=CMD|' /C calc'!A0,attacker@example.com,viewer
+Kabir Mehta,kabir.mehta@example.com,security_ops
+Sneha Kulkarni,sneha.kulkarni@example.com,ml_engineer

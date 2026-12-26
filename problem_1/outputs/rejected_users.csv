@@ -1,0 +1,5 @@
+line,name,email,reason
+6,Duplicate User,aarav.sharma@example.com,duplicate_email
+7,Invalid Email User,not-an-email,invalid_email
+8,,missing.name@example.com,empty_name
+9,=CMD|' /C calc'!A0,attacker@example.com,potential_csv_formula_injection
